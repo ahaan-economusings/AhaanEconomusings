@@ -412,6 +412,7 @@
     .modal-body th { color: var(--text); font-weight: 600; border-bottom: 1px solid var(--border-md); }
     .modal-body th:first-child, .modal-body td:first-child { text-align: left; padding-left: 0; }
     .modal-body td.neg { color: #A32D2D; }
+    .modal-body table.text-table th, .modal-body table.text-table td { text-align: left; vertical-align: top; }
     .modal-body td.pos { color: var(--teal-dark); }
     .modal-body .table-note { font-size: 12px; color: var(--text-hint); margin: 0 0 0.5rem; }
 
@@ -516,7 +517,7 @@
 
 <div class="tab-bar">
   <div class="tab active" id="tab-portfolio" onclick="showTab('portfolio',this)">Portfolio <span class="tab-count">4</span></div>
-  <div class="tab"        id="tab-musings"   onclick="showTab('musings',this)">Musings <span class="tab-count">9</span></div>
+  <div class="tab"        id="tab-musings"   onclick="showTab('musings',this)">Musings <span class="tab-count">11</span></div>
   <div class="tab"        id="tab-about"     onclick="showTab('about',this)">About</div>
 </div>
 
@@ -676,6 +677,32 @@
       <div class="post-num">01</div>
       <div class="post-content">
         <div class="post-meta">
+          <span class="post-tag tag-market">Markets</span>
+          <span class="post-date">November 2026</span>
+        </div>
+        <h2>Global market correction</h2>
+        <p class="post-excerpt">The S&amp;P 500 fell 11.6% from its October record and the Nasdaq wiped out its gains for 2026. Worries about AI spending, rising interest rates and fear fed on each other. What happened, why, and what it shows about expectations in markets.</p>
+        <span class="post-read">Read</span>
+      </div>
+    </div>
+
+    <div class="post" onclick="openPost(1)">
+      <div class="post-num">02</div>
+      <div class="post-content">
+        <div class="post-meta">
+          <span class="post-tag tag-macro">Macro</span>
+          <span class="post-date">November 2026</span>
+        </div>
+        <h2>Goldfall: Think on your Rates</h2>
+        <p class="post-excerpt">Gold took twelve years to go from $1,000 to $2,000, then less than four months to go from $4,000 to $5,000. The date gold first crossed each $1,000 mark, and what was happening in the world each time.</p>
+        <span class="post-read">Read</span>
+      </div>
+    </div>
+
+    <div class="post" onclick="openPost(2)">
+      <div class="post-num">03</div>
+      <div class="post-content">
+        <div class="post-meta">
           <span class="post-tag tag-market">Weekly update</span>
           <span class="post-date">September 2026</span>
         </div>
@@ -685,8 +712,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(1)">
-      <div class="post-num">02</div>
+    <div class="post" onclick="openPost(3)">
+      <div class="post-num">04</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-macro">Macro</span>
@@ -698,8 +725,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(2)">
-      <div class="post-num">03</div>
+    <div class="post" onclick="openPost(4)">
+      <div class="post-num">05</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-market">Markets</span>
@@ -711,8 +738,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(3)">
-      <div class="post-num">04</div>
+    <div class="post" onclick="openPost(5)">
+      <div class="post-num">06</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-market">Markets</span>
@@ -724,8 +751,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(4)">
-      <div class="post-num">05</div>
+    <div class="post" onclick="openPost(6)">
+      <div class="post-num">07</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-market">Weekly update</span>
@@ -737,8 +764,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(5)">
-      <div class="post-num">06</div>
+    <div class="post" onclick="openPost(7)">
+      <div class="post-num">08</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-market">Weekly update</span>
@@ -750,8 +777,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(6)">
-      <div class="post-num">07</div>
+    <div class="post" onclick="openPost(8)">
+      <div class="post-num">09</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-market">Markets</span>
@@ -763,8 +790,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(7)">
-      <div class="post-num">08</div>
+    <div class="post" onclick="openPost(9)">
+      <div class="post-num">10</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-macro">Macro</span>
@@ -776,8 +803,8 @@
       </div>
     </div>
 
-    <div class="post" onclick="openPost(8)">
-      <div class="post-num">09</div>
+    <div class="post" onclick="openPost(10)">
+      <div class="post-num">11</div>
       <div class="post-content">
         <div class="post-meta">
           <span class="post-tag tag-uae">UAE markets</span>
@@ -814,7 +841,7 @@
 
   <div class="stats-row">
     <div class="stat-box">
-      <span class="stat-num">9</span>
+      <span class="stat-num">11</span>
       <div class="stat-lbl">Posts</div>
     </div>
     <div class="stat-box">
@@ -843,6 +870,111 @@
 
 <script>
   const POSTS = [
+    {
+      tag: 'Markets', tagClass: 'tag-market',
+      date: 'November 2026',
+      title: "Global market correction",
+      body: `
+        <h3>1. What happened?</h3>
+        <p>The US stock market experienced a significant fall:</p>
+        <ul>
+          <li>The S&amp;P 500 dropped 11.6% from its record high on 6 October.</li>
+          <li>This officially pushed it into <span class="term" tabindex="0" data-tip="A fall of at least 10% from a recent peak.">correction</span> territory (a fall of at least 10% from its recent peak).</li>
+          <li>The Nasdaq lost all its gains for 2026 and was down 2.7% for the year.</li>
+          <li>The S&amp;P 500 experienced seven consecutive sessions of losses.</li>
+        </ul>
+        <h3>2. Why did the correction happen?</h3>
+        <p>A Reuters article from 22 November identifies three major reasons.</p>
+        <p><strong>A. Concerns about AI investment</strong></p>
+        <p>Investors began questioning whether companies were spending too much money on AI infrastructure and data centres.</p>
+        <p>The concern was that the huge investments might not generate enough future profits to justify current stock valuations.</p>
+        <p><strong>B. Rising interest rates</strong></p>
+        <p>The Federal Reserve's move towards higher interest rates made investors nervous.</p>
+        <p>Higher interest rates:</p>
+        <ul>
+          <li>Increase borrowing costs.</li>
+          <li>Make bonds and savings more attractive relative to equities.</li>
+          <li>Reduce the <span class="term" tabindex="0" data-tip="What a future sum of money is worth today, once you account for the fact that money now is worth more than the same amount later.">present value</span> of companies' expected future earnings.</li>
+          <li>Can discourage investment and consumption.</li>
+        </ul>
+        <p><strong>C. Investor sentiment and fear</strong></p>
+        <p>As stock prices declined, investors became increasingly nervous and began selling their holdings.</p>
+        <p>This created further downward pressure on stock prices.</p>
+        <h3>3. What were investors doing?</h3>
+        <p>Interestingly, not everyone saw the correction negatively.</p>
+        <p>Some investors believed falling stock prices presented an opportunity to buy shares at cheaper valuations.</p>
+        <p>However, others believed the correction could continue.</p>
+        <p>The article discusses the <span class="term" tabindex="0" data-tip="The Cboe Volatility Index. It measures how much volatility investors expect in the S&amp;P 500 over the next 30 days, based on options prices.">VIX</span>, commonly known as Wall Street's fear gauge.</p>
+        <p><strong>VIX volatility index: 35.89</strong><br>Closing level reported on Friday, 20 November 2026</p>
+        <ul>
+          <li>Above 30 generally indicates elevated market fear.</li>
+          <li>Around 40 can indicate extreme investor anxiety.</li>
+          <li>Its long-term average is considerably lower.</li>
+        </ul>
+        <h3>4. Economic concepts illustrated</h3>
+        <div class="table-wrap"><table class="text-table"><thead><tr><th>IB Economics concept</th><th>Application</th></tr></thead><tbody>
+          <tr><td>Speculation</td><td>Investors had potentially overvalued AI companies.</td></tr>
+          <tr><td>Interest rates</td><td>Higher rates made equities less attractive.</td></tr>
+          <tr><td>Expectations</td><td>Uncertainty about future AI profits affected current share prices.</td></tr>
+          <tr><td>Confidence</td><td>Fear encouraged investors to sell.</td></tr>
+          <tr><td>Wealth effect</td><td>Falling share prices reduce household and investor wealth.</td></tr>
+          <tr><td>Market correction</td><td>Asset prices adjusted after excessive valuations.</td></tr>
+        </tbody></table></div>
+        <h3>5. The most interesting economic insight</h3>
+        <p>The article highlights an important distinction:</p>
+        <p>A falling stock market does not necessarily mean that the economy's productive capacity or underlying fundamentals have deteriorated by the same amount.</p>
+        <p>Sometimes stock prices fall because expectations about future profits become less optimistic.</p>
+        <p>This is particularly relevant to the AI sector, where valuations had reflected substantial expectations of future growth.</p>
+        <h3>6. Conclusion</h3>
+        <p>The November 2026 equity market correction illustrates how financial markets are driven not only by current economic fundamentals but also by expectations about the future. As concerns over AI profitability and tighter monetary policy intensified, investor confidence weakened, triggering a repricing of financial assets. The correction demonstrates how changes in expectations can amplify volatility and potentially generate negative wealth effects across the wider economy.</p>
+        <h3>Sources</h3>
+        <ul>
+          <li><a href="https://www.reuters.com/business/finance/correction-or-deeper-reckoning-investors-seek-signs-us-stock-selling-will-abate-2026-11-22/" target="_blank" rel="noopener">Correction or deeper reckoning? Investors seek signs US stock selling will abate | Reuters</a></li>
+        </ul>
+      `
+    },
+    {
+      tag: 'Macro', tagClass: 'tag-macro',
+      date: 'November 2026',
+      title: "Goldfall: Think on your Rates",
+      body: `
+        <div class="table-wrap"><table class="text-table"><caption>Gold's $1,000 milestones</caption><thead><tr><th>Level</th><th>Date first crossed</th><th>What was happening</th></tr></thead><tbody>
+          <tr><td>$1,000</td><td>Thu 13 March 2008 (futures and spot); Fri 14 March 2008 (first London benchmark above $1,000)</td><td>Bear Stearns collapsing, record-low dollar, oil above $110</td></tr>
+          <tr><td>$2,000</td><td>Tue 4 August 2020</td><td>Covid-19 pandemic: ultra-low interest rates and US stimulus talks</td></tr>
+          <tr><td>$3,000</td><td>Fri 14 March 2025</td><td>Trump's tariff war, 19 days before the 2 April "Liberation Day" tariffs</td></tr>
+          <tr><td>$4,000</td><td>Tue 7 October 2025 (futures); Wed 8 October 2025 (spot)</td><td>US government shutdown in its second week, Fed rate cuts under way, political turmoil in France and Japan, weak dollar; 21 days before the Fed's 29 October cut</td></tr>
+          <tr><td>$5,000</td><td>Sun 25 January 2026 (spot and futures, late-Sunday trading in New York); Mon 26 January 2026 (first London benchmark above $5,000)</td><td>Trump's clashes with allies over Greenland, investors pulling out of government bonds and currencies, dollar slide; 5 days before the 30 January crash after Warsh was named Fed chair</td></tr>
+        </tbody></table></div>
+        <p><strong>$1,000 (March 2008).</strong> On Thursday 13 March, COMEX gold for April delivery hit $1,000 in morning floor trading, then slipped back to about $997. Spot gold went above $1,000 for the first time at 10:35am New York time that day, and the week ended with a London afternoon fix of $1,003.50. That Friday 14 March was the day the Bear Stearns rescue began.</p>
+        <p>The level didn't hold. Gold went back above $1,000 in February 2009, its first time since March 2008, and again in September 2009, before staying above it for good. So "during the financial crisis" is accurate, but it happened six months before Lehman Brothers failed, in the crisis's early stage.</p>
+        <p><strong>$2,000 (August 2020).</strong> Spot gold climbed as much as 2% to $2,017.39 on 4 August, and US futures reached a record $2,034.40. Reuters credited safe-haven buying, a dollar near two-year lows and deeply negative real interest rates. The next day, the LBMA said the London gold price had exceeded $2,000/oz for the first time in its 100+ year history.</p>
+        <p><strong>$3,000 (March 2025).</strong> Spot gold hit a record $3,004.86 on Friday 14 March, its thirteenth all-time high of 2025. It came a few hours after the biggest US stocks entered correction territory, 10% off highs set less than a month earlier. In Reuters' report, investors were seeking cover from the economic uncertainty created by Trump's tariff war.</p>
+        <p><strong>$4,000 (October 2025).</strong></p>
+        <ul>
+          <li><strong>$4,000 futures:</strong> December futures in New York, the most-traded contract, passed $4,000 for the first time as the US government shutdown entered its second week. That was Tuesday 7 October.</li>
+          <li><strong>$4,000 spot:</strong> Spot gold went through $4,000 on Wednesday, reaching $4,011.18.</li>
+          <li><strong>$4,000 background:</strong> The rally was driven by the shutdown, a wobble in tech stocks, and political shake-ups in Japan and France.</li>
+        </ul>
+        <p><strong>$5,000 (January 2026).</strong></p>
+        <ul>
+          <li><strong>$5,000 spot and futures:</strong> Gold passed $5,000 on Sunday, driven by Trump's reshaping of international relations and investors retreating from government bonds and currencies.</li>
+          <li><strong>$5,000 London benchmark:</strong> The LBMA price first reached $5,093.55 at the morning auction on 26 January.</li>
+          <li><strong>$5,000 background:</strong> Renewed US&ndash;NATO tension over Greenland gave the rally fresh momentum.</li>
+        </ul>
+        <h3>Sources</h3>
+        <ul>
+          <li>CNN</li>
+          <li>Reuters, "Gold vaults $3,000 in rush for safety from market, political worry"</li>
+          <li>Investing.com</li>
+          <li>S&amp;P Global</li>
+          <li>ING Think</li>
+          <li>VnExpress</li>
+          <li>Bloomberg</li>
+          <li>Seeking Alpha</li>
+          <li>LBMA</li>
+        </ul>
+      `
+    },
     {
       tag: 'Weekly update', tagClass: 'tag-market',
       date: 'September 2026',
